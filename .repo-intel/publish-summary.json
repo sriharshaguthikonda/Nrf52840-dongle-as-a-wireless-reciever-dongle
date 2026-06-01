@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/Nrf52840-dongle-as-a-wireless-reciever-dongle",
+    "generatedAt":  "2026-06-01T06:06:46.4121642Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  48618,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "2c280dff043c541f0ab8270a05269e52a69b8726",
+                     "path":  ".repo-intel/branches/remote-origin/master__2c280dff043c/repo-map-full.json",
+                     "bytes":  45394
+                 }
+             ]
+}
